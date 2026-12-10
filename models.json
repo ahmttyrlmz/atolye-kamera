@@ -1,0 +1,26 @@
+{
+  "ppe.pt": {
+    "url": "https://huggingface.co/jashwanthpeddisetty0712/ppe-detection-yolov8m/resolve/main/best.pt",
+    "sha256": "f95e051d78f876ba1eab452a093b02e35d925cc63e30d2e9671299abf8d697fe"
+  },
+  "yolo11n-pose.pt": {
+    "url": "https://huggingface.co/Ultralytics/YOLO11/resolve/main/yolo11n-pose.pt",
+    "sha256": "869e83fcdffdc7371fa4e34cd8e51c838cc729571d1635e5141e3075e9319dc0"
+  },
+  "yoloe-11s-seg-pf.pt": {
+    "url": "https://github.com/ultralytics/assets/releases/download/v8.3.0/yoloe-11s-seg-pf.pt",
+    "sha256": "292bdf157a9ec7315f34b567cb93467c5043cd1889a1cc18abbfdeb88d7a948d"
+  },
+  "teacher.pth": {
+    "url": "https://huggingface.co/MSherbinii/efficientad-cable/resolve/5d57c8b11dc73f10c5c888f3b00706836238f8e7/teacher.pth",
+    "sha256": "75e8c2a26fe7848ebead6f76a4296ca165019ff7062c9e8cb9b4ff76b26d823a"
+  },
+  "student.pth": {
+    "url": "https://huggingface.co/MSherbinii/efficientad-cable/resolve/5d57c8b11dc73f10c5c888f3b00706836238f8e7/student.pth",
+    "sha256": "22605b5a3e2000fa1012bdf8e6a02fb6e19f6d91957e21585d7040080a5ce8fb"
+  },
+  "autoencoder.pth": {
+    "url": "https://huggingface.co/MSherbinii/efficientad-cable/resolve/5d57c8b11dc73f10c5c888f3b00706836238f8e7/autoencoder.pth",
+    "sha256": "caa89696f6eb69b6f438fa69220bfb5bc48f5a00cc3c3a0563eec276eeb620d9"
+  }
+}
